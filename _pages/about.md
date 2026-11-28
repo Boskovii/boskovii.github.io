@@ -31,7 +31,7 @@ Exoskeletons have the potential to transform human mobility, yet their benefits 
 
 I am currently a Research Fellow in Bioengineering at the [Harvard Biodesign Lab](https://biodesign.seas.harvard.edu/), where I am working with Prof. Conor Walsh on a powered ankle exoskeleton for people recovering from stroke. My PhD research interests center on three questions:
 
-1. **How can we identify what an individual wants to gain from an exoskeleton and personalize the optimization objective accordingly?**
+1. **How can we infer an individual’s priorities among competing movement goals and encode them into personalized optimization objectives?**
 2. **How should assistance adapt as a person’s movement priorities and ability to use the device evolve?**
 3. **How can we design exoskeletons that are practical for long-term use in homes and communities?**
 

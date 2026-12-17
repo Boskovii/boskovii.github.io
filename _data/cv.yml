@@ -85,11 +85,11 @@
       institution: Harvard Biodesign Lab, Boston, MA
       year: Sep 2026 - Present
       description:
-        - Redesigned the control enclosure of a powered ankle exoskeleton to accommodate increased battery capacity and higher motor torque requirements for post-stroke users, supporting extended operation and deployment in home and community environments
-        - Improved the durability of the exoskeleton's drivetrain with stronger replacement torque pins, a custom axial retention washer to keep the pins from vibrating out of place, and steel threaded inserts to stop fasteners from loosening during use
-        - Developing auditory and vibrotactile biofeedback systems to promote increased paretic trailing limb angle during post-stroke walking, including hardware design and integration into the existing ROS 2 framework
-        - Exploring how biofeedback-guided gait training can be combined with human-in-the-loop optimization to improve personalization of exoskeleton assistance and walking outcomes relevant to community ambulation
-    - title: Undergraduate Team Lead
+        - Lead the transition of a powered ankle exoskeleton from supervised laboratory testing toward home use, currently focusing on reducing the required sensor count and implementing a mobile user interface
+        - Redesigned and fabricated the exoskeleton's control enclosure to accommodate increased battery capacity and a soft-power board, supporting higher torque output
+        - Implemented several exoskeleton reliability upgrades, including an actuator-connector retention mechanism, aluminum reinforcement plates for an ankle-foot orthosis, and helical inserts to prevent fasteners from loosening during participant studies
+        - Support post-stroke participant studies by placing motion-capture markers, calibrating the COSMED K5 metabolic system, and collecting, labeling, and processing motion-capture data in Qualisys Track Manager
+    - title: Undergraduate Researcher & Team Lead
       institution: Exoskeleton and Prosthetic Intelligent Controls (EPIC) Lab, Georgia Tech
       year: Aug 2023 - May 2026
       url: /projects/1_project/
@@ -99,7 +99,7 @@
         - Fabricated rapid prototypes using SLS/SLA/FDM 3D printing and manufactured final components using wet-laminated and prepreg carbon-fiber layups
         - Collected kinematic datasets from able-bodied and stroke-impaired participants using VICON across cyclic and non-cyclic locomotor tasks
         - Built multimodal motion-capture datasets (infrared markers, force plates, EMG, IMUs, insole pressure, gait mapping) and automated validation tools in MATLAB to rapidly flag gaps in data and erroneous trials
-        - Performed clinical evaluations of stroke participants using the Fugl-Meyer Assessment, enabling correlation of movement data with severity of impairment
+        - Assisted with clinical evaluations of stroke participants using the Fugl-Meyer Assessment, enabling correlation of movement data with severity of impairment
         - Coordinated a team of undergraduate researchers by mentoring new members, supporting development of teammates' technical and research skills, and facilitating communication with lab faculty
     - title: Undergraduate Researcher
       institution: Physiology of Wearable Robotics (PoWeR) Lab, Georgia Tech

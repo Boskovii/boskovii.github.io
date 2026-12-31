@@ -17,6 +17,7 @@
   contents:
     - Human-Robot Interaction
     - Wearable Robotics
+    - Biomechanics
     - Haptics
 
 - title: Education
@@ -30,6 +31,7 @@
         - "Thesis: <em>A Device-Agnostic Framework for Evaluating Physical Human-Robot Interface Design in Wearable Robotics</em>"
         - title: Relevant Coursework
           contents:
+            - Modeling and Control of Motion Systems
             - Robotics
             - Machine Design
             - System Dynamics
@@ -44,7 +46,7 @@
   contents:
     - year: Spring 2026
       items:
-        - title: "National Science Foundation Graduate Research Fellowship Program (Declined)"
+        - title: "National Science Foundation Graduate Research Fellowship Program (Awarded; Declined)"
           contents:
             - "Awarded for the research plan <em>Adaptive Neck-Shoulder Exoskeleton for Reducing Surgeon Fatigue</em> (<a href='/assets/pdf/NSF_GRFP_Research_Plan.pdf' target='_blank'>PDF</a>, <a href='https://www.gatech.edu/news/2026/05/21/georgia-tech-students-and-alumni-awarded-prestigious-nsf-fellowships' target='_blank'>Georgia Tech News</a>).<span class='para-gap'></span><span class='cv-note'>Unfortunately, I had to decline the award because I was not enrolling in a PhD program in Fall 2026 and was not able to defer it. I chose to take a gap year to thru-hike the Pacific Crest Trail and complete a research fellowship at the Harvard Biodesign Lab to better define my research goals and interests before starting a PhD. Reapplied in October 2026.</span>"
         - title: "George W. Woodruff School of Mechanical Engineering Outstanding Scholar Award"
@@ -71,7 +73,7 @@
   contents:
     - "Mhaskar, Y., Park, D., <strong>Bošković, A.</strong>, Young, A. (December 2026). “Ergonomic Robotic Hip Exoskeleton Design with Integrated Second-Skin On-Body Sensing.” Accepted for publication in the <em>ASME Journal of Biomechanical Engineering</em>."
     - "Iaschi, M., Lin, J., Wang, T., He, J., <strong>Bošković, A.</strong>, Dolfi, L., Chen, T. G., Goldman, D. I. (September 2026). “Many-Legged Morphology Enables Dynamic Robotic Climbing.” Under review at the <em>IEEE International Conference on Robotics and Automation (ICRA)</em>."
-    - "Alshareef, A., <strong>Bošković, A.</strong>, Houle, D., Kousik, S., Sawicki, G. (Expected December 2026). “Design and Validation of a Robotic Dynamometer to Measure Dynamic Human Work Loop and Force Control.” Manuscript in preparation."
+    - "Alshareef, A., <strong>Bošković, A.</strong>, Houle, D., Kousik, S., Sawicki, G. “Design and Validation of a Robotic Dynamometer to Measure Dynamic Human Work Loop and Force Control.” Manuscript in preparation."
 
 - title: Presentations
   type: list
